@@ -1,0 +1,504 @@
+{
+  "faq": [
+    {
+      "id": 1,
+      "question": "Quel est l'objectif principal de l'application mobile de recrutement intelligent ?",
+      "answer": "L'objectif principal est d'améliorer l'efficacité et la pertinence du recrutement pour les candidats (notamment les jeunes diplômés) et les entreprises grâce à l'IA, en automatisant la création de CV, en analysant les profils et offres, et en proposant un matching pertinent avec score de compatibilité."
+    },
+    {
+      "id": 2,
+      "question": "Quelles technologies sont utilisées pour développer l'application ?",
+      "answer": "Langage : JavaScript/TypeScript ; Frontend web : React ; Mobile : React Native ; Backend : NestJS ; Base de données : PostgreSQL ; IA : NLP et algorithmes de matching ; Outils : Git, Figma."
+    },
+    {
+      "id": 3,
+      "question": "Quelles sont les fonctionnalités principales pour un candidat ?",
+      "answer": "Inscription sécurisée, création et gestion de profil (compétences, expériences, formation), génération automatique de CV professionnel, téléchargement PDF, consultation des offres recommandées avec score de compatibilité, postulation en ligne, suivi des candidatures et notifications."
+    },
+    {
+      "id": 4,
+      "question": "Quelles sont les fonctionnalités principales pour une entreprise ?",
+      "answer": "Inscription, publication/modification/suppression d'offres d'emploi, consultation des profils candidats, classement automatique des candidats par score de compatibilité, contact via messagerie intégrée, gestion des candidatures (validation/refus)."
+    },
+    {
+      "id": 5,
+      "question": "Quel est le rôle de l'administrateur sur la plateforme ?",
+      "answer": "Gestion des utilisateurs, modération des offres et profils, configuration des paramètres (seuils de matching, mots-clés), consultation des statistiques (nombre d'utilisateurs, offres, candidatures), maintenance technique."
+    },
+    {
+      "id": 6,
+      "question": "Quelles sont les principales fonctionnalités basées sur l'intelligence artificielle ?",
+      "answer": "Analyse de texte (extraction compétences/mots-clés), calcul d'un score de compatibilité profil-offre, génération automatique de CV avec mise en page professionnelle, recommandations personnalisées d'offres ou de profils."
+    },
+    {
+      "id": 7,
+      "question": "Quelles sont les contraintes techniques du projet ?",
+      "answer": "Application mobile multiplateforme React Native (Android/iOS), performances rapides pour le calcul des scores, sécurité des données personnelles (authentification sécurisée, chiffrement, conformité RGPD)."
+    },
+    {
+      "id": 8,
+      "question": "Quelles sont les exigences non fonctionnelles de l'application ?",
+      "answer": "Interface simple et ergonomique, sécurité des données (chiffrement), temps de réponse < 2 secondes, compatibilité Android et iOS, évolutivité pour supporter un grand nombre d'utilisateurs."
+    },
+    {
+      "id": 9,
+      "question": "Comment la sécurité et la confidentialité des données sont-elles assurées ?",
+      "answer": "Authentification JWT ou OAuth2, gestion des rôles (candidat/entreprise/admin), chiffrement des données sensibles, conformité RGPD (consentement, droit à l'oubli, portabilité), protection contre injections SQL et failles XSS."
+    },
+    {
+      "id": 10,
+      "question": "Quels sont les résultats attendus du projet ?",
+      "answer": "Application mobile fonctionnelle (Android et iOS), interface web, système de génération automatique de CV, algorithme de matching avec score de compatibilité, interface ergonomique, base de données sécurisée."
+    },
+    {
+      "id": 11,
+      "question": "Quelles sont les limites des solutions existantes (LinkedIn, Indeed, Glassdoor) ?",
+      "answer": "LinkedIn : matching peu précis, CV standardisé ; Indeed : recommandations génériques ; Glassdoor : fonctionnalités de candidature limitées. Elles manquent d'outils d'aide à la création de CV, de scoring automatique et ne sont pas spécifiquement adaptées aux jeunes diplômés."
+    },
+    {
+      "id": 12,
+      "question": "Quelle est la valeur ajoutée de la solution proposée par rapport aux concurrents ?",
+      "answer": "Génération automatique de CV, moteur de matching intelligent avec score de compatibilité, classement automatique des candidats pour les entreprises, interface intuitive, centralisation complète du processus de recrutement."
+    },
+    {
+      "id": 13,
+      "question": "Quelles sont les perspectives d'évolution de l'application ?",
+      "answer": "Version web complémentaire, module d'entretiens vidéo, recommandations d'amélioration de CV par IA, gestion multilingue, extension du matching par deep learning."
+    },
+    {
+      "id": 14,
+      "question": "Quelle méthodologie de travail est suivie pour le développement ?",
+      "answer": "Analyse des besoins, conception (UML, maquettes), développement itératif en sprints (méthode agile simplifiée), tests unitaires et fonctionnels à chaque étape, validation finale par l'utilisateur."
+    },
+    {
+      "id": 15,
+      "question": "L'application permet-elle de postuler en un clic ?",
+      "answer": "Oui, après avoir consulté une offre avec son score de compatibilité, le candidat peut postuler en un clic."
+    },
+    {
+      "id": 16,
+      "question": "Le candidat peut-il modifier son profil après l'avoir créé ?",
+      "answer": "Oui, le candidat peut modifier son profil et son CV à tout moment, et le CV est régénéré automatiquement en fonction des nouvelles informations."
+    },
+    {
+      "id": 17,
+      "question": "L'application propose-t-elle un suivi des candidatures ?",
+      "answer": "Oui, le candidat peut suivre l'état de ses candidatures : envoyée, consultée, acceptée, refusée. Des notifications sont envoyées par email ou dans l'application."
+    },
+    {
+      "id": 18,
+      "question": "L'entreprise peut-elle contacter les candidats directement ?",
+      "answer": "Oui, via une messagerie intégrée à la plateforme, sans avoir à partager d'adresses email personnelles."
+    },
+    {
+      "id": 19,
+      "question": "Comment sont calculés les scores de compatibilité ?",
+      "answer": "L'algorithme de matching compare les compétences, l'expérience, la formation et les mots-clés extraits du profil candidat et de l'offre d'emploi, puis calcule un score pondéré."
+    },
+    {
+      "id": 20,
+      "question": "L'application est-elle conforme au RGPD ?",
+      "answer": "Oui, la plateforme respecte le RGPD : consentement explicite des utilisateurs, droit à l'oubli, portabilité des données, chiffrement des informations sensibles."
+    },
+    {
+      "id": 21,
+      "question": "Quel type de comptes existe-t-il sur la plateforme ?",
+      "answer": "Trois types de comptes : Candidat, Entreprise et Administrateur. Chaque rôle a des permissions spécifiques."
+    },
+    {
+      "id": 22,
+      "question": "Les CV générés sont-ils personnalisables ?",
+      "answer": "Oui, l'IA génère un CV structuré et professionnel, mais le candidat peut modifier les informations avant génération et le formatage est personnalisable."
+    },
+    {
+      "id": 23,
+      "question": "L'application propose-t-elle des filtres pour rechercher des offres ?",
+      "answer": "Oui, le candidat peut filtrer les offres par domaine, localisation, type de contrat, durée, rémunération, etc."
+    },
+    {
+      "id": 24,
+      "question": "L'entreprise peut-elle modifier une offre déjà publiée ?",
+      "answer": "Oui, l'entreprise peut modifier ou désactiver une offre à tout moment depuis son tableau de bord."
+    },
+    {
+      "id": 25,
+      "question": "L'application est-elle disponible sur Android et iOS ?",
+      "answer": "Oui, grâce à React Native, l'application mobile fonctionne sur Android et iOS à partir d'une seule base de code."
+    },
+    {
+      "id": 26,
+      "question": "Quel est le rôle de l'IA dans la génération de CV ?",
+      "answer": "L'IA analyse les informations saisies, suggère des améliorations (compétences manquantes, reformulations) et propose une mise en page professionnelle adaptée au secteur d'activité."
+    },
+    {
+      "id": 27,
+      "question": "Les utilisateurs peuvent-ils importer un CV existant ?",
+      "answer": "Oui, l'application permet d'importer un CV existant (PDF ou Word) ; l'IA extrait automatiquement les informations pour pré-remplir le profil."
+    },
+    {
+      "id": 28,
+      "question": "Comment l'application aide-t-elle les jeunes diplômés ?",
+      "answer": "En générant un CV professionnel malgré un manque d'expérience, en proposant des offres adaptées à leur formation, et en mettant en avant leurs compétences et stages."
+    },
+    {
+      "id": 29,
+      "question": "L'application peut-elle être utilisée en version web ?",
+      "answer": "Oui, une interface web complémentaire est prévue, développée avec React, accessible depuis n'importe quel navigateur."
+    },
+    {
+      "id": 30,
+      "question": "L'entreprise peut-elle consulter les CV des candidats ?",
+      "answer": "Oui, l'entreprise accède au profil complet et au CV de chaque candidat ayant postulé ou étant recommandé."
+    },
+    {
+      "id": 31,
+      "question": "Quels types de notifications les utilisateurs reçoivent-ils ?",
+      "answer": "Notifications par email et dans l'application : nouvelle offre recommandée, changement de statut de candidature, message reçu, offre expirée, etc."
+    },
+    {
+      "id": 32,
+      "question": "L'application est-elle gratuite pour les candidats ?",
+      "answer": "Le cahier des charges ne précise pas le modèle économique, mais l'objectif est d'offrir un service accessible, probablement gratuit pour les candidats."
+    },
+    {
+      "id": 33,
+      "question": "Comment l'application protège-t-elle contre les fraudes ?",
+      "answer": "Modération des offres et profils par l'administrateur, authentification sécurisée, vérification des comptes entreprises, signalement d'abus possible."
+    },
+    {
+      "id": 34,
+      "question": "L'application peut-elle être multilingue ?",
+      "answer": "La gestion multilingue est une perspective d'évolution, mais n'est pas prévue dans la version initiale."
+    },
+    {
+      "id": 35,
+      "question": "Quel est le temps de réponse maximum pour les requêtes ?",
+      "answer": "Le cahier des charges impose un temps de réponse inférieur à 2 secondes pour toutes les requêtes."
+    },
+    {
+      "id": 36,
+      "question": "L'application propose-t-elle un classement automatique des candidats ?",
+      "answer": "Oui, pour chaque offre, l'entreprise voit la liste des candidats classés par score de compatibilité décroissant."
+    },
+    {
+      "id": 37,
+      "question": "Le candidat peut-il voir son score de compatibilité pour une offre ?",
+      "answer": "Oui, chaque offre recommandée affiche un score de compatibilité (exemple : 85% de correspondance avec votre profil)."
+    },
+    {
+      "id": 38,
+      "question": "L'application permet-elle de postuler à plusieurs offres simultanément ?",
+      "answer": "Oui, le candidat peut postuler à autant d'offres qu'il le souhaite, séparément ou via des recommandations groupées."
+    },
+    {
+      "id": 39,
+      "question": "Les entreprises peuvent-elles consulter des statistiques sur leurs offres ?",
+      "answer": "Oui, le tableau de bord entreprise affiche le nombre de vues, de candidatures, le profil des candidats, etc."
+    },
+    {
+      "id": 40,
+      "question": "L'application est-elle adaptée aux recrutements internationaux ?",
+      "answer": "Initialement conçue pour le marché local, mais l'architecture technique permet une évolution vers l'international (multilingue, devise, etc.)."
+    },
+    {
+      "id": 41,
+      "question": "Comment l'application gère-t-elle l'expérience utilisateur ?",
+      "answer": "Interface intuitive, parcours simplifié, onboarding guidé, accès rapide aux fonctionnalités clés (CV, offres, candidatures)."
+    },
+    {
+      "id": 42,
+      "question": "L'application propose-t-elle des recommandations d'amélioration de CV ?",
+      "answer": "C'est une perspective d'évolution (module IA supplémentaire) qui pourra suggérer des compétences à ajouter ou des reformulations."
+    },
+    {
+      "id": 43,
+      "question": "Quelle base de données est utilisée ?",
+      "answer": "PostgreSQL, une base de données relationnelle robuste et sécurisée."
+    },
+    {
+      "id": 44,
+      "question": "Le backend est-il scalable ?",
+      "answer": "Oui, NestJS permet un architecture modulaire et scalable pour supporter un nombre croissant d'utilisateurs."
+    },
+    {
+      "id": 45,
+      "question": "Les mots de passe sont-ils stockés en clair ?",
+      "answer": "Non, les mots de passe sont hachés et salés avant stockage en base de données."
+    },
+    {
+      "id": 46,
+      "question": "L'application peut-elle être hébergée sur un serveur privé ?",
+      "answer": "Oui, l'application est livrée avec son code source et peut être déployée sur n'importe quel serveur compatible Node.js/PostgreSQL."
+    },
+    {
+      "id": 47,
+      "question": "L'application est-elle accessible aux personnes handicapées ?",
+      "answer": "Le cahier des charges ne le mentionne pas explicitement, mais l'ergonomie et l'accessibilité sont des bonnes pratiques recommandées."
+    },
+    {
+      "id": 48,
+      "question": "Les candidats peuvent-ils supprimer leur compte ?",
+      "answer": "Oui, le droit à l'oubli (RGPD) permet aux candidats de supprimer leur compte et toutes leurs données."
+    },
+    {
+      "id": 49,
+      "question": "L'application propose-t-elle un mode sombre (dark mode) ?",
+      "answer": "Non spécifié dans le cahier des charges, mais peut être ajouté comme fonctionnalité secondaire."
+    },
+    {
+      "id": 50,
+      "question": "Combien de temps faut-il pour générer un CV ?",
+      "answer": "La génération est quasi instantanée (moins de 2 secondes) grâce aux algorithmes optimisés."
+    },
+    {
+      "id": 51,
+      "question": "L'application peut-elle analyser une offre d'emploi en image ?",
+      "answer": "Non, l'analyse est basée sur du texte. L'entreprise saisit les offres dans des champs structurés."
+    },
+    {
+      "id": 52,
+      "question": "Les administrateurs peuvent-ils bloquer un utilisateur malveillant ?",
+      "answer": "Oui, l'administrateur peut suspendre ou supprimer tout compte utilisateur en cas de non-respect des règles."
+    },
+    {
+      "id": 53,
+      "question": "L'application permet-elle l'export des données utilisateur ?",
+      "answer": "Oui, conformément au RGPD, tout utilisateur peut exporter ses données personnelles au format JSON ou CSV."
+    },
+    {
+      "id": 54,
+      "question": "Les offres d'emploi expirées sont-elles archivées ?",
+      "answer": "Oui, les offres désactivées ou expirées sont archivées et ne sont plus visibles par les candidats."
+    },
+    {
+      "id": 55,
+      "question": "L'application propose-t-elle des entretiens vidéo intégrés ?",
+      "answer": "C'est une perspective d'évolution, pas prévu dans la version initiale."
+    },
+    {
+      "id": 56,
+      "question": "Le candidat peut-il sauvegarder des offres pour postuler plus tard ?",
+      "answer": "Oui, une fonctionnalité de favoris permet de sauvegarder des offres et d'y revenir plus tard."
+    },
+    {
+      "id": 57,
+      "question": "L'entreprise peut-elle recevoir des alertes automatiques ?",
+      "answer": "Oui, l'entreprise peut paramétrer des alertes pour être notifiée lorsqu'un candidat avec un score élevé postule."
+    },
+    {
+      "id": 58,
+      "question": "L'application est-elle compatible avec les systèmes ATS (Applicant Tracking System) ?",
+      "answer": "Non spécifié, mais des API d'export peuvent être développées pour s'interfacer avec des ATS tiers."
+    },
+    {
+      "id": 59,
+      "question": "Les CV sont-ils générés en format PDF ?",
+      "answer": "Oui, le téléchargement du CV se fait au format PDF, prêt à être imprimé ou envoyé."
+    },
+    {
+      "id": 60,
+      "question": "L'application peut-elle être utilisée hors ligne ?",
+      "answer": "Non, une connexion internet est requise pour accéder aux offres, postuler et recevoir des notifications."
+    },
+    {
+      "id": 61,
+      "question": "Quel est le coût de développement estimé ?",
+      "answer": "Le cahier des charges ne mentionne pas de budget, car c'est un projet académique ou interne."
+    },
+    {
+      "id": 62,
+      "question": "Les entreprises peuvent-elles publier des offres de stage ?",
+      "answer": "Oui, le type de contrat (CDI, CDD, stage, alternance) est un champ dans la publication d'offre."
+    },
+    {
+      "id": 63,
+      "question": "L'application détecte-t-elle les faux profils ?",
+      "answer": "Une modération manuelle par l'administrateur est prévue, plus des vérifications basiques (email, téléphone)."
+    },
+    {
+      "id": 64,
+      "question": "Les photos de profil sont-elles obligatoires ?",
+      "answer": "Non, les photos sont facultatives pour respecter les règles contre les discriminations à l'embauche."
+    },
+    {
+      "id": 65,
+      "question": "L'application propose-t-elle un chat en temps réel ?",
+      "answer": "Oui, une messagerie intégrée permet aux entreprises et candidats d'échanger directement sur la plateforme."
+    },
+    {
+      "id": 66,
+      "question": "Les messages sont-ils sauvegardés ?",
+      "answer": "Oui, l'historique des conversations est conservé pour permettre le suivi des échanges."
+    },
+    {
+      "id": 67,
+      "question": "Les entreprises peuvent-elles noter les candidats ?",
+      "answer": "Non spécifié, mais une fonctionnalité de feedback après entretien pourrait être ajoutée."
+    },
+    {
+      "id": 68,
+      "question": "L'application est-elle sécurisée contre le vol de session ?",
+      "answer": "Oui, les jetons JWT ont une durée de vie limitée et sont renouvelés périodiquement."
+    },
+    {
+      "id": 69,
+      "question": "Les administrateurs peuvent-ils voir les conversations privées ?",
+      "answer": "Non, les messages sont chiffrés et l'administrateur n'y a pas accès pour respecter la vie privée."
+    },
+    {
+      "id": 70,
+      "question": "Comment sont gérées les mises à jour de l'application mobile ?",
+      "answer": "Via les stores officiels (Google Play et App Store), avec un processus CI/CD automatisé."
+    },
+    {
+      "id": 71,
+      "question": "L'application supporte-t-elle la reconnaissance vocale ?",
+      "answer": "Non, ce n'est pas prévu dans le périmètre initial."
+    },
+    {
+      "id": 72,
+      "question": "Les candidats peuvent-ils voir quelles entreprises ont consulté leur profil ?",
+      "answer": "Non spécifié. Dans les versions futures, une notification pourrait être ajoutée."
+    },
+    {
+      "id": 73,
+      "question": "L'application propose-t-elle des modèles de CV différents ?",
+      "answer": "Oui, plusieurs templates de CV seront disponibles (classique, moderne, créatif, etc.)."
+    },
+    {
+      "id": 74,
+      "question": "Les entreprises peuvent-elles importer des offres en masse ?",
+      "answer": "Non, chaque offre est saisie individuellement, mais un import CSV pourrait être ajouté."
+    },
+    {
+      "id": 75,
+      "question": "L'application est-elle ouverte aux freelances ?",
+      "answer": "Oui, les profils freelances peuvent s'inscrire comme candidats et rechercher des missions."
+    },
+    {
+      "id": 76,
+      "question": "Les jeunes diplômés sans expérience sont-ils pénalisés par l'algorithme ?",
+      "answer": "Non, l'algorithme valorise aussi la formation, les compétences, les stages et projets personnels."
+    },
+    {
+      "id": 77,
+      "question": "L'application peut-elle suggérer des formations complémentaires ?",
+      "answer": "C'est une fonctionnalité avancée qui pourrait être ajoutée ultérieurement."
+    },
+    {
+      "id": 78,
+      "question": "L'entreprise peut-elle programmer des entretiens via l'application ?",
+      "answer": "Actuellement non, mais c'est une évolution possible (module entretiens vidéo avec calendrier)."
+    },
+    {
+      "id": 79,
+      "question": "Quels sont les indicateurs clés pour l'administrateur ?",
+      "answer": "Nombre d'utilisateurs actifs, offres publiées, candidatures déposées, taux de matching moyen, temps de réponse."
+    },
+    {
+      "id": 80,
+      "question": "La plateforme peut-elle être personnalisée aux couleurs d'une entreprise ?",
+      "answer": "Non, c'est une plateforme unique multi-entreprises, pas un SaaS white-label."
+    },
+    {
+      "id": 81,
+      "question": "Les données sont-elles sauvegardées régulièrement ?",
+      "answer": "Oui, des backups automatisés de la base de données sont effectués quotidiennement."
+    },
+    {
+      "id": 82,
+      "question": "L'application est-elle accessible via une API publique ?",
+      "answer": "Non, les API sont internes au système, mais pourraient être ouvertes en perspective."
+    },
+    {
+      "id": 83,
+      "question": "Les entreprises peuvent-elles être notées par les candidats ?",
+      "answer": "Non prévu initialement, mais l'intégration d'avis sur les entreprises (comme Glassdoor) est une perspective."
+    },
+    {
+      "id": 84,
+      "question": "Quel est le langage de programmation principal ?",
+      "answer": "TypeScript est préféré à JavaScript pour la robustesse et le typage statique."
+    },
+    {
+      "id": 85,
+      "question": "Les maquettes sont-elles disponibles avant développement ?",
+      "answer": "Oui, la phase de conception inclut la création de maquettes sur Figma validées par les utilisateurs."
+    },
+    {
+      "id": 86,
+      "question": "Les tests sont-ils automatisés ?",
+      "answer": "Oui, des tests unitaires et fonctionnels sont écrits et exécutés à chaque sprint."
+    },
+    {
+      "id": 87,
+      "question": "L'application peut-elle fonctionner sans IA (mode dégradé) ?",
+      "answer": "Oui, le matching basique par mots-clés reste disponible, mais les scores seront moins précis."
+    },
+    {
+      "id": 88,
+      "question": "Les administrateurs peuvent-ils paramétrer les seuils de matching ?",
+      "answer": "Oui, l'administrateur peut configurer les poids des critères (compétences, expérience, formation)."
+    },
+    {
+      "id": 89,
+      "question": "L'application est-elle adaptée aux très grandes entreprises (plus de 10 000 salariés) ?",
+      "answer": "Oui, l'architecture scalable permet de gérer un grand nombre d'offres et de candidats."
+    },
+    {
+      "id": 90,
+      "question": "Y a-t-il une version de démonstration disponible ?",
+      "answer": "Une démo fonctionnelle sera présentée en fin de projet pour validation."
+    },
+    {
+      "id": 91,
+      "question": "L'application peut-elle être déployée sur Docker ?",
+      "answer": "Oui, le déploiement via conteneurs Docker est recommandé pour faciliter l'installation."
+    },
+    {
+      "id": 92,
+      "question": "Quel est le niveau d'éducation requis pour utiliser l'application ?",
+      "answer": "Aucun, l'interface est intuitive et accessible aux utilisateurs non techniques."
+    },
+    {
+      "id": 93,
+      "question": "Les offres d'emploi peuvent-elles inclure des pièces jointes ?",
+      "answer": "Oui, l'entreprise peut joindre des fichiers (fiche de poste, logo, etc.) à une offre."
+    },
+    {
+      "id": 94,
+      "question": "Le CV généré respecte-t-il les normes européennes ?",
+      "answer": "Oui, le format Europass est disponible parmi les modèles proposés."
+    },
+    {
+      "id": 95,
+      "question": "L'application peut-elle être déployée sur un serveur maison ?",
+      "answer": "Oui, car tout le code est open source/interne et aucune dépendance propriétaire n'est requise."
+    },
+    {
+      "id": 96,
+      "question": "Les administrateurs peuvent-ils créer des rapports personnalisés ?",
+      "answer": "Oui, l'interface admin permet de générer des rapports statistiques sur différentes périodes."
+    },
+    {
+      "id": 97,
+      "question": "L'application gère-t-elle les fuseaux horaires ?",
+      "answer": "Oui, tous les horaires (publication d'offre, candidature) sont stockés en UTC et affichés localement."
+    },
+    {
+      "id": 98,
+      "question": "Les notifications peuvent-être désactivées par l'utilisateur ?",
+      "answer": "Oui, chaque utilisateur peut configurer ses préférences de notifications (email, push)."
+    },
+    {
+      "id": 99,
+      "question": "L'application est-elle conforme aux lois sur la non-discrimination ?",
+      "answer": "Oui, l'algorithme ne prend pas en compte l'âge, le sexe, la religion ou l'origine. Seules les compétences comptent."
+    },
+    {
+      "id": 100,
+      "question": "Où puis-je trouver le code source de l'application ?",
+      "answer": "Le code sera disponible dans un dépôt Git privé ou public selon la politique du projet."
+    }
+  ]
+}
